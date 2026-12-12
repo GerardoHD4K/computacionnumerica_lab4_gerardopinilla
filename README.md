@@ -5,7 +5,7 @@ Aplicación de interpolación polinomial (Newton, Vandermonde y Lagrange), difer
 ## Autoría y asignatura
 
 - **Estudiantes:** Matías Araya · Gerardo Pinilla
-- **Sección:** Sección 1
+- **Sección:** Sección 2
 - **Asignatura:** Computación Numérica (INF-321) — Universidad Católica del Maule
 
 ## Descripción del problema y de los datos
@@ -18,7 +18,7 @@ Entre el 22 y el 26 de junio de 2023 un sistema frontal dejó lluvias intensas e
 ## Estructura del repositorio
 
 ```text
-computacionnumerica_lab4_gerardopinilla/
+computacionnumerica_lab4_gerardopinilla_matiasaraya/
 ├── README.md
 ├── informe.md
 ├── requirements.txt
@@ -57,4 +57,4 @@ python src/p5_volumenes.py
 
 ## Herramientas de IA utilizadas
 
-- **Google Gemini:** apoyo para revisar la estructura de los scripts en Python y verificar fórmulas numéricas (el detalle de cada prompt está en(informe.md)).
+- **Google Gemini:** apoyo para revisar la estructura de los scripts en Python y verificar fórmulas numéricas (el detalle de cada prompt está en[informe.md]).
