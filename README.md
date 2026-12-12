@@ -57,4 +57,4 @@ python src/p5_volumenes.py
 
 ## Herramientas de IA utilizadas
 
-- **Google Gemini:** apoyo para revisar la estructura de los scripts en Python y verificar fórmulas numéricas (el detalle de cada prompt está en[informe](informe.md)).
+- **Google Gemini:** apoyo para revisar la estructura de los scripts en Python y verificar fórmulas numéricas (el detalle de cada prompt está en [informe](informe.md)).
